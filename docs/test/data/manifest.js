@@ -673,7 +673,7 @@ window.__THAR_CONFIG = {
         {
           "fileName": "data/tweets.js",
           "globalName": "YTD.tweets.part0",
-          "count": "11550"
+          "count": "9130"
         }
       ]
     },
