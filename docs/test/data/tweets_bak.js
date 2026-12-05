@@ -4,6 +4,233 @@ window.YTD.tweets.part0 = [
       "edit_info": {
         "initial": {
           "editTweetIds": [
+            "2124232214665707633"
+          ],
+          "editableUntil": "2026-11-21T21:03:20.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": false
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "user_mentions": [],
+        "urls": []
+      },
+      "display_text_range": [
+        "0",
+        "139"
+      ],
+      "favorite_count": "7",
+      "id_str": "2124232214665707633",
+      "truncated": false,
+      "retweet_count": "0",
+      "id": "2124232214665707633",
+      "created_at": "Sat Nov 21 20:03:20 +0000 2026",
+      "favorited": false,
+      "full_text": "西门庆和西瓜相继复出，小笨鸡和四月的队伍立即兵强马壮了。\n\n而大卫失大C和大润子，开空间也没太大兴致了。\n\n去小笨鸡房间吧，只能放下身段，顺着四月说话。\n\n但又看不顺眼四月借缘溪行对如歌屡下狠手，心里憋屈，刻意发文怼小笨鸡和四月。\n\n小笨鸡表面客客气气，内心也怨恨大卫反复无常。",
+      "lang": "zh"
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
+            "2122582626787860527"
+          ],
+          "editableUntil": "2026-11-17T07:48:28.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": false
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "entities": {
+        "user_mentions": [
+          {
+            "name": "1028",
+            "screen_name": "April1010101010",
+            "indices": [
+              "0",
+              "16"
+            ],
+            "id_str": "1842894826184085504",
+            "id": "1842894826184085504"
+          }
+        ],
+        "urls": [],
+        "symbols": [],
+        "media": [
+          {
+            "expanded_url": "https://x.com/fngfng79/status/2122582626787860527/video/1",
+            "indices": [
+              "34",
+              "57"
+            ],
+            "url": "https://t.co/xYOZDSHLlu",
+            "media_url": "http://pbs.twimg.com/media/HXTtgs4WQAAe0Q8.jpg",
+            "id_str": "2122582470457442304",
+            "id": "2122582470457442304",
+            "media_url_https": "https://pbs.twimg.com/media/HXTtgs4WQAAe0Q8.jpg",
+            "sizes": {
+              "small": {
+                "w": "263",
+                "h": "346",
+                "resize": "fit"
+              },
+              "medium": {
+                "w": "263",
+                "h": "346",
+                "resize": "fit"
+              },
+              "large": {
+                "w": "263",
+                "h": "346",
+                "resize": "fit"
+              },
+              "thumb": {
+                "w": "150",
+                "h": "150",
+                "resize": "crop"
+              }
+            },
+            "type": "photo",
+            "display_url": "pic.x.com/xYOZDSHLlu"
+          }
+        ],
+        "hashtags": []
+      },
+      "display_text_range": [
+        "0",
+        "57"
+      ],
+      "favorite_count": "2",
+      "in_reply_to_status_id_str": "2122534465792819624",
+      "id_str": "2122582626787860527",
+      "in_reply_to_user_id": "1842894826184085504",
+      "truncated": false,
+      "retweet_count": "0",
+      "id": "2122582626787860527",
+      "in_reply_to_status_id": "2122534465792819624",
+      "possibly_sensitive": false,
+      "created_at": "Tue Nov 17 06:48:28 +0000 2026",
+      "favorited": false,
+      "full_text": "@April1010101010 如歌直播片段和翠儿姐的AI复原图 https://t.co/xYOZDSHLlu",
+      "lang": "zh",
+      "in_reply_to_screen_name": "April1010101010",
+      "in_reply_to_user_id_str": "1842894826184085504",
+      "extended_entities": {
+        "media": [
+          {
+            "expanded_url": "https://x.com/fngfng79/status/2122582626787860527/video/1",
+            "indices": [
+              "34",
+              "57"
+            ],
+            "url": "https://t.co/xYOZDSHLlu",
+            "media_url": "http://pbs.twimg.com/media/HXTtgs4WQAAe0Q8.jpg",
+            "id_str": "2122582470457442304",
+            "id": "2122582470457442304",
+            "media_url_https": "https://pbs.twimg.com/media/HXTtgs4WQAAe0Q8.jpg",
+            "sizes": {
+              "small": {
+                "w": "263",
+                "h": "346",
+                "resize": "fit"
+              },
+              "medium": {
+                "w": "263",
+                "h": "346",
+                "resize": "fit"
+              },
+              "large": {
+                "w": "263",
+                "h": "346",
+                "resize": "fit"
+              },
+              "thumb": {
+                "w": "150",
+                "h": "150",
+                "resize": "crop"
+              }
+            },
+            "type": "photo",
+            "display_url": "pic.x.com/xYOZDSHLlu"
+          },
+          {
+            "expanded_url": "https://x.com/fngfng79/status/2122582626787860527/video/1",
+            "indices": [
+              "34",
+              "57"
+            ],
+            "url": "https://t.co/xYOZDSHLlu",
+            "media_url": "http://pbs.twimg.com/amplify_video_thumb/2122582470444933120/img/qiKOyITLIyMZTPMi.jpg",
+            "id_str": "2122582470444933120",
+            "video_info": {
+              "aspect_ratio": [
+                "120",
+                "211"
+              ],
+              "duration_millis": "1300",
+              "variants": [
+                {
+                  "bitrate": "632000",
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2122582470444933120/vid/avc1/320x562/TLp4HO3kBl5dO2Sx.mp4?tag=14"
+                },
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2122582470444933120/pl/3SUgVj17uINPd-DR.m3u8?tag=14"
+                },
+                {
+                  "bitrate": "950000",
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2122582470444933120/vid/avc1/480x844/15x8RUmkQiNC1dfT.mp4?tag=14"
+                }
+              ]
+            },
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "id": "2122582470444933120",
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2122582470444933120/img/qiKOyITLIyMZTPMi.jpg",
+            "sizes": {
+              "small": {
+                "w": "387",
+                "h": "680",
+                "resize": "fit"
+              },
+              "large": {
+                "w": "480",
+                "h": "844",
+                "resize": "fit"
+              },
+              "medium": {
+                "w": "480",
+                "h": "844",
+                "resize": "fit"
+              },
+              "thumb": {
+                "w": "150",
+                "h": "150",
+                "resize": "crop"
+              }
+            },
+            "type": "video",
+            "display_url": "pic.x.com/xYOZDSHLlu"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
             "2120182077517857061"
           ],
           "editableUntil": "2026-11-10T16:49:33.000Z",
@@ -261,6 +488,68 @@ window.YTD.tweets.part0 = [
       "created_at": "Sun Nov 08 17:45:47 +0000 2026",
       "favorited": false,
       "full_text": "@Xuzhihong1964 那些年，歌姐打过的女人们。\n\n这个疯子，连小猫猫，猫主席，温一姐都敢打，难怪🥩肉桂露B一统中推。 https://t.co/TSJpoCTv5E",
+      "lang": "zh",
+      "in_reply_to_screen_name": "Xuzhihong1964",
+      "in_reply_to_user_id_str": "840566324845805572"
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
+            "2119485526604677566"
+          ],
+          "editableUntil": "2026-11-08T18:41:42.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": false
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "user_mentions": [
+          {
+            "name": "徐志鸿",
+            "screen_name": "Xuzhihong1964",
+            "indices": [
+              "0",
+              "14"
+            ],
+            "id_str": "840566324845805572",
+            "id": "840566324845805572"
+          }
+        ],
+        "urls": [
+          {
+            "url": "https://t.co/6ChZhznNF3",
+            "expanded_url": "https://x.com/fngfng79/status/2119479767401369640",
+            "display_url": "x.com/fngfng79/statu…",
+            "indices": [
+              "39",
+              "62"
+            ]
+          }
+        ]
+      },
+      "display_text_range": [
+        "0",
+        "62"
+      ],
+      "favorite_count": "2",
+      "in_reply_to_status_id_str": "2119474638531211531",
+      "id_str": "2119485526604677566",
+      "in_reply_to_user_id": "840566324845805572",
+      "truncated": false,
+      "retweet_count": "0",
+      "id": "2119485526604677566",
+      "in_reply_to_status_id": "2119474638531211531",
+      "possibly_sensitive": false,
+      "created_at": "Sun Nov 08 17:41:42 +0000 2026",
+      "favorited": false,
+      "full_text": "@Xuzhihong1964 🧊冰冰姐揭露如歌搞不清伦敦比纽约早几个小时。😂 https://t.co/6ChZhznNF3",
       "lang": "zh",
       "in_reply_to_screen_name": "Xuzhihong1964",
       "in_reply_to_user_id_str": "840566324845805572"
@@ -1205,6 +1494,186 @@ window.YTD.tweets.part0 = [
           }
         ]
       }
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
+            "2118406761354871015"
+          ],
+          "editableUntil": "2026-11-05T19:15:04.658Z",
+          "editsRemaining": "5",
+          "isEditEligible": false
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "user_mentions": [
+          {
+            "name": "疯疯癫癫-屹立不倒",
+            "screen_name": "fngfng79",
+            "indices": [
+              "3",
+              "12"
+            ],
+            "id_str": "2110389928731299841",
+            "id": "2110389928731299841"
+          },
+          {
+            "name": "徐志鸿",
+            "screen_name": "Xuzhihong1964",
+            "indices": [
+              "14",
+              "28"
+            ],
+            "id_str": "840566324845805572",
+            "id": "840566324845805572"
+          }
+        ],
+        "urls": []
+      },
+      "display_text_range": [
+        "0",
+        "140"
+      ],
+      "favorite_count": "0",
+      "id_str": "2118406761354871015",
+      "truncated": false,
+      "retweet_count": "0",
+      "id": "2118406761354871015",
+      "created_at": "Thu Nov 05 18:15:04 +0000 2026",
+      "favorited": false,
+      "full_text": "RT @fngfng79: @Xuzhihong1964 疯疯癫癫公开提醒小美女，如歌不是什么好🦜。\n\n她唯一吹嘘的唱歌，也是地板级水平，温丸翠都是她的天花板。\n\n焦点大哥号被举报，如歌也有责任，她就是唱歌空间的一粒老鼠💩，把无辜歌友们都牵连到八卦纷争里面了。\n\n泼妇代言唱歌空…",
+      "lang": "zh"
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
+            "2118406710171762731"
+          ],
+          "editableUntil": "2026-11-05T19:14:52.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": false
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "user_mentions": [
+          {
+            "name": "徐志鸿",
+            "screen_name": "Xuzhihong1964",
+            "indices": [
+              "0",
+              "14"
+            ],
+            "id_str": "840566324845805572",
+            "id": "840566324845805572"
+          }
+        ],
+        "urls": [
+          {
+            "url": "https://t.co/NZxDKIHFWu",
+            "expanded_url": "https://x.com/fngfng79/status/2118384132153569711",
+            "display_url": "x.com/fngfng79/statu…",
+            "indices": [
+              "138",
+              "161"
+            ]
+          }
+        ]
+      },
+      "display_text_range": [
+        "0",
+        "161"
+      ],
+      "favorite_count": "2",
+      "in_reply_to_status_id_str": "2118385207858393426",
+      "id_str": "2118406710171762731",
+      "in_reply_to_user_id": "840566324845805572",
+      "truncated": false,
+      "retweet_count": "1",
+      "id": "2118406710171762731",
+      "in_reply_to_status_id": "2118385207858393426",
+      "possibly_sensitive": false,
+      "created_at": "Thu Nov 05 18:14:52 +0000 2026",
+      "favorited": false,
+      "full_text": "@Xuzhihong1964 疯疯癫癫公开提醒小美女，如歌不是什么好🦜。\n\n她唯一吹嘘的唱歌，也是地板级水平，温丸翠都是她的天花板。\n\n焦点大哥号被举报，如歌也有责任，她就是唱歌空间的一粒老鼠💩，把无辜歌友们都牵连到八卦纷争里面了。\n\n泼妇代言唱歌空间，就是一个笑话，我去！ https://t.co/NZxDKIHFWu",
+      "lang": "zh",
+      "in_reply_to_screen_name": "Xuzhihong1964",
+      "in_reply_to_user_id_str": "840566324845805572"
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
+            "2118405003215802408"
+          ],
+          "editableUntil": "2026-11-05T19:08:05.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": false
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "user_mentions": [
+          {
+            "name": "徐志鸿",
+            "screen_name": "Xuzhihong1964",
+            "indices": [
+              "0",
+              "14"
+            ],
+            "id_str": "840566324845805572",
+            "id": "840566324845805572"
+          }
+        ],
+        "urls": [
+          {
+            "url": "https://t.co/wFLnqzlKVf",
+            "expanded_url": "https://x.com/fngfng79/status/2118387542966026710",
+            "display_url": "x.com/fngfng79/statu…",
+            "indices": [
+              "25",
+              "48"
+            ]
+          }
+        ]
+      },
+      "display_text_range": [
+        "0",
+        "48"
+      ],
+      "favorite_count": "1",
+      "in_reply_to_status_id_str": "2118385207858393426",
+      "id_str": "2118405003215802408",
+      "in_reply_to_user_id": "840566324845805572",
+      "truncated": false,
+      "retweet_count": "0",
+      "id": "2118405003215802408",
+      "in_reply_to_status_id": "2118385207858393426",
+      "possibly_sensitive": false,
+      "created_at": "Thu Nov 05 18:08:05 +0000 2026",
+      "favorited": false,
+      "full_text": "@Xuzhihong1964 疯疯癫癫叫号如歌～ https://t.co/wFLnqzlKVf",
+      "lang": "zh",
+      "in_reply_to_screen_name": "Xuzhihong1964",
+      "in_reply_to_user_id_str": "840566324845805572"
     }
   },
   {
@@ -6126,6 +6595,62 @@ window.YTD.tweets.part0 = [
       "edit_info": {
         "initial": {
           "editTweetIds": [
+            "2117103437812830715"
+          ],
+          "editableUntil": "2026-11-02T04:56:08.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": false
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "user_mentions": [
+          {
+            "name": "如歌Naomi🇬🇧🏴󠁧󠁢󠁥󠁮󠁧󠁿🇭🇰",
+            "screen_name": "NaomiRuguoruge",
+            "indices": [
+              "39",
+              "54"
+            ],
+            "id_str": "1490381387958034436",
+            "id": "1490381387958034436"
+          },
+          {
+            "name": "1028",
+            "screen_name": "qiangweikai22",
+            "indices": [
+              "55",
+              "69"
+            ],
+            "id_str": "1422867163950374914",
+            "id": "1422867163950374914"
+          }
+        ],
+        "urls": []
+      },
+      "display_text_range": [
+        "0",
+        "69"
+      ],
+      "favorite_count": "7",
+      "id_str": "2117103437812830715",
+      "truncated": false,
+      "retweet_count": "0",
+      "id": "2117103437812830715",
+      "created_at": "Mon Nov 02 03:56:08 +0000 2026",
+      "favorited": false,
+      "full_text": "近期热点是四月艾瑞儿大战如歌杨婊弟。\n\n几轮观点下来，吃瓜群众认为谁赢了？\n\n@NaomiRuguoruge @qiangweikai22",
+      "lang": "zh"
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
             "2117095010877497746"
           ],
           "editableUntil": "2026-11-02T04:22:38.000Z",
@@ -7372,6 +7897,296 @@ window.YTD.tweets.part0 = [
       "lang": "zh",
       "in_reply_to_screen_name": "Xuzhihong1964",
       "in_reply_to_user_id_str": "840566324845805572"
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
+            "2116929717324390694"
+          ],
+          "editableUntil": "2026-11-01T17:25:49.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": true
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "entities": {
+        "user_mentions": [],
+        "urls": [],
+        "symbols": [],
+        "media": [
+          {
+            "expanded_url": "https://x.com/fngfng79/status/2116929717324390694/video/1",
+            "indices": [
+              "148",
+              "171"
+            ],
+            "url": "https://t.co/oFMjApwtx8",
+            "media_url": "http://pbs.twimg.com/amplify_video_thumb/2116929391192047616/img/93bz_nVK0PCChxaS.jpg",
+            "id_str": "2116929391192047616",
+            "id": "2116929391192047616",
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2116929391192047616/img/93bz_nVK0PCChxaS.jpg",
+            "sizes": {
+              "small": {
+                "w": "510",
+                "h": "680",
+                "resize": "fit"
+              },
+              "large": {
+                "w": "720",
+                "h": "960",
+                "resize": "fit"
+              },
+              "medium": {
+                "w": "720",
+                "h": "960",
+                "resize": "fit"
+              },
+              "thumb": {
+                "w": "150",
+                "h": "150",
+                "resize": "crop"
+              }
+            },
+            "type": "photo",
+            "display_url": "pic.x.com/oFMjApwtx8"
+          }
+        ],
+        "hashtags": []
+      },
+      "display_text_range": [
+        "0",
+        "171"
+      ],
+      "favorite_count": "7",
+      "id_str": "2116929717324390694",
+      "truncated": false,
+      "retweet_count": "2",
+      "id": "2116929717324390694",
+      "possibly_sensitive": false,
+      "created_at": "Sun Nov 01 16:25:49 +0000 2026",
+      "favorited": false,
+      "full_text": "报哥来稿：\n\n23年10月30日大卫房间，大卫地平线温蒂和报哥讨论撩骚。\n\n大卫首先挑拨，地哥转嫁让如歌回答，温蒂嘲笑地哥没底线，如歌上钩，最后报哥精彩点评。\n\n地哥辩护渣男不找有夫之妇，负分。这个地哥专找有夫之妇，意图学西门庆人财两收。\n\n有仇必报点评一针见血，直击要害。\n\n想念报哥地哥了。 https://t.co/oFMjApwtx8",
+      "lang": "zh",
+      "extended_entities": {
+        "media": [
+          {
+            "expanded_url": "https://x.com/fngfng79/status/2116929717324390694/video/1",
+            "indices": [
+              "148",
+              "171"
+            ],
+            "url": "https://t.co/oFMjApwtx8",
+            "media_url": "http://pbs.twimg.com/amplify_video_thumb/2116929391192047616/img/93bz_nVK0PCChxaS.jpg",
+            "id_str": "2116929391192047616",
+            "video_info": {
+              "aspect_ratio": [
+                "3",
+                "4"
+              ],
+              "duration_millis": "51966",
+              "variants": [
+                {
+                  "bitrate": "2176000",
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2116929391192047616/vid/avc1/720x960/OCbXq623zajFdg7q.mp4?tag=14"
+                },
+                {
+                  "bitrate": "950000",
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2116929391192047616/vid/avc1/480x640/Z2hJeOJcX6VSUYup.mp4?tag=14"
+                },
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2116929391192047616/pl/KFE1ohXtOMry-het.m3u8?tag=14"
+                },
+                {
+                  "bitrate": "632000",
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2116929391192047616/vid/avc1/320x426/SbOUwImmKJDkTlGn.mp4?tag=14"
+                }
+              ]
+            },
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "id": "2116929391192047616",
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2116929391192047616/img/93bz_nVK0PCChxaS.jpg",
+            "sizes": {
+              "small": {
+                "w": "510",
+                "h": "680",
+                "resize": "fit"
+              },
+              "large": {
+                "w": "720",
+                "h": "960",
+                "resize": "fit"
+              },
+              "medium": {
+                "w": "720",
+                "h": "960",
+                "resize": "fit"
+              },
+              "thumb": {
+                "w": "150",
+                "h": "150",
+                "resize": "crop"
+              }
+            },
+            "type": "video",
+            "display_url": "pic.x.com/oFMjApwtx8"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
+            "2116928720745197909"
+          ],
+          "editableUntil": "2026-11-01T17:21:52.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": true
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "entities": {
+        "user_mentions": [],
+        "urls": [],
+        "symbols": [],
+        "media": [
+          {
+            "expanded_url": "https://x.com/fngfng79/status/2116928720745197909/video/1",
+            "indices": [
+              "98",
+              "121"
+            ],
+            "url": "https://t.co/heY3NLfUGK",
+            "media_url": "http://pbs.twimg.com/amplify_video_thumb/2116928680840581120/img/DcPySzV33bCjdwbw.jpg",
+            "id_str": "2116928680840581120",
+            "id": "2116928680840581120",
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2116928680840581120/img/DcPySzV33bCjdwbw.jpg",
+            "sizes": {
+              "large": {
+                "w": "720",
+                "h": "1006",
+                "resize": "fit"
+              },
+              "small": {
+                "w": "487",
+                "h": "680",
+                "resize": "fit"
+              },
+              "thumb": {
+                "w": "150",
+                "h": "150",
+                "resize": "crop"
+              },
+              "medium": {
+                "w": "720",
+                "h": "1006",
+                "resize": "fit"
+              }
+            },
+            "type": "photo",
+            "display_url": "pic.x.com/heY3NLfUGK"
+          }
+        ],
+        "hashtags": []
+      },
+      "display_text_range": [
+        "0",
+        "121"
+      ],
+      "favorite_count": "7",
+      "id_str": "2116928720745197909",
+      "truncated": false,
+      "retweet_count": "2",
+      "id": "2116928720745197909",
+      "possibly_sensitive": false,
+      "created_at": "Sun Nov 01 16:21:52 +0000 2026",
+      "favorited": false,
+      "full_text": "杨小弟来稿：  地哥认证如歌智商不及杨小弟的1%，比所有女人都蠢。  \n\n借用猫姐的经典语录，这个智商问题以后不要再讨论了，以地平线的结论为准。  \n\n小弟姐玩鸽子，只需要动用1%的智商就够了。 https://t.co/heY3NLfUGK",
+      "lang": "zh",
+      "extended_entities": {
+        "media": [
+          {
+            "expanded_url": "https://x.com/fngfng79/status/2116928720745197909/video/1",
+            "indices": [
+              "98",
+              "121"
+            ],
+            "url": "https://t.co/heY3NLfUGK",
+            "media_url": "http://pbs.twimg.com/amplify_video_thumb/2116928680840581120/img/DcPySzV33bCjdwbw.jpg",
+            "id_str": "2116928680840581120",
+            "video_info": {
+              "aspect_ratio": [
+                "360",
+                "503"
+              ],
+              "duration_millis": "13421",
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2116928680840581120/pl/APS1rnZI-Mki9pG3.m3u8?tag=14&v=2e5"
+                },
+                {
+                  "bitrate": "632000",
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2116928680840581120/vid/avc1/320x446/6Cq5hY7i0nPIDG-n.mp4?tag=14"
+                },
+                {
+                  "bitrate": "950000",
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2116928680840581120/vid/avc1/480x670/vFyyTPiHmx7m2Uj4.mp4?tag=14"
+                },
+                {
+                  "bitrate": "2176000",
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2116928680840581120/vid/avc1/720x1006/lfH51EswCQfv2efj.mp4?tag=14"
+                }
+              ]
+            },
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "id": "2116928680840581120",
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2116928680840581120/img/DcPySzV33bCjdwbw.jpg",
+            "sizes": {
+              "large": {
+                "w": "720",
+                "h": "1006",
+                "resize": "fit"
+              },
+              "small": {
+                "w": "487",
+                "h": "680",
+                "resize": "fit"
+              },
+              "thumb": {
+                "w": "150",
+                "h": "150",
+                "resize": "crop"
+              },
+              "medium": {
+                "w": "720",
+                "h": "1006",
+                "resize": "fit"
+              }
+            },
+            "type": "video",
+            "display_url": "pic.x.com/heY3NLfUGK"
+          }
+        ]
+      }
     }
   },
   {
@@ -11811,6 +12626,92 @@ window.YTD.tweets.part0 = [
           }
         ]
       }
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
+            "2115796489498726577"
+          ],
+          "editableUntil": "2026-10-29T14:22:47.351Z",
+          "editsRemaining": "5",
+          "isEditEligible": false
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "user_mentions": [
+          {
+            "name": "疯疯癫癫-屹立不倒",
+            "screen_name": "fngfng79",
+            "indices": [
+              "3",
+              "12"
+            ],
+            "id_str": "2110389928731299841",
+            "id": "2110389928731299841"
+          }
+        ],
+        "urls": []
+      },
+      "display_text_range": [
+        "0",
+        "27"
+      ],
+      "favorite_count": "0",
+      "id_str": "2115796489498726577",
+      "truncated": false,
+      "retweet_count": "0",
+      "id": "2115796489498726577",
+      "created_at": "Thu Oct 29 13:22:47 +0000 2026",
+      "favorited": false,
+      "full_text": "RT @fngfng79: 如歌和地平线到底聊骚没有？",
+      "lang": "zh"
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
+            "2115796465209442565"
+          ],
+          "editableUntil": "2026-10-29T14:22:41.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": false
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "user_mentions": [],
+        "urls": []
+      },
+      "display_text_range": [
+        "0",
+        "13"
+      ],
+      "favorite_count": "4",
+      "in_reply_to_status_id_str": "2115796251274772940",
+      "id_str": "2115796465209442565",
+      "in_reply_to_user_id": "2110389928731299841",
+      "truncated": false,
+      "retweet_count": "2",
+      "id": "2115796465209442565",
+      "in_reply_to_status_id": "2115796251274772940",
+      "created_at": "Thu Oct 29 13:22:41 +0000 2026",
+      "favorited": false,
+      "full_text": "如歌和地平线到底聊骚没有？",
+      "lang": "zh",
+      "in_reply_to_screen_name": "fngfng79",
+      "in_reply_to_user_id_str": "2110389928731299841"
     }
   },
   {
@@ -18996,6 +19897,57 @@ window.YTD.tweets.part0 = [
       "edit_info": {
         "initial": {
           "editTweetIds": [
+            "2113685255458537657"
+          ],
+          "editableUntil": "2026-10-23T18:33:29.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": false
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "user_mentions": [
+          {
+            "name": "Coffee.G777咖啡姐",
+            "screen_name": "Question222333",
+            "indices": [
+              "0",
+              "15"
+            ],
+            "id_str": "1242347746763440129",
+            "id": "1242347746763440129"
+          }
+        ],
+        "urls": []
+      },
+      "display_text_range": [
+        "0",
+        "87"
+      ],
+      "favorite_count": "0",
+      "in_reply_to_status_id_str": "2113670587948360073",
+      "id_str": "2113685255458537657",
+      "in_reply_to_user_id": "1242347746763440129",
+      "truncated": false,
+      "retweet_count": "0",
+      "id": "2113685255458537657",
+      "in_reply_to_status_id": "2113670587948360073",
+      "created_at": "Fri Oct 23 17:33:29 +0000 2026",
+      "favorited": false,
+      "full_text": "@Question222333 我理解你，但如歌不同。\n\n吴月娘教了如歌好多次她是被动还击，但人家坚称自己就是看不惯杨小弟和丸子，是她主动打别人的，现在还声称打丸打杨第一人。",
+      "lang": "zh",
+      "in_reply_to_screen_name": "Question222333",
+      "in_reply_to_user_id_str": "1242347746763440129"
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
             "2113655715277463617"
           ],
           "editableUntil": "2026-10-23T16:36:07.003Z",
@@ -19771,6 +20723,57 @@ window.YTD.tweets.part0 = [
       "lang": "zh",
       "in_reply_to_screen_name": "hgffshlcdkha",
       "in_reply_to_user_id_str": "2112904739281051648"
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
+            "2113559157076844807"
+          ],
+          "editableUntil": "2026-10-23T10:12:25.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": false
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "user_mentions": [
+          {
+            "name": "Coffee.G777咖啡姐",
+            "screen_name": "Question222333",
+            "indices": [
+              "0",
+              "15"
+            ],
+            "id_str": "1242347746763440129",
+            "id": "1242347746763440129"
+          }
+        ],
+        "urls": []
+      },
+      "display_text_range": [
+        "0",
+        "24"
+      ],
+      "favorite_count": "1",
+      "in_reply_to_status_id_str": "2113482494830092293",
+      "id_str": "2113559157076844807",
+      "in_reply_to_user_id": "1242347746763440129",
+      "truncated": false,
+      "retweet_count": "0",
+      "id": "2113559157076844807",
+      "in_reply_to_status_id": "2113482494830092293",
+      "created_at": "Fri Oct 23 09:12:25 +0000 2026",
+      "favorited": false,
+      "full_text": "@Question222333 你在回避说如歌😂",
+      "lang": "ja",
+      "in_reply_to_screen_name": "Question222333",
+      "in_reply_to_user_id_str": "1242347746763440129"
     }
   },
   {
@@ -21003,6 +22006,41 @@ window.YTD.tweets.part0 = [
       "lang": "zh",
       "in_reply_to_screen_name": "wuyanliushe",
       "in_reply_to_user_id_str": "1653154321675223041"
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
+            "2113396037612359976"
+          ],
+          "editableUntil": "2026-10-22T23:24:15.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": false
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "user_mentions": [],
+        "urls": []
+      },
+      "display_text_range": [
+        "0",
+        "24"
+      ],
+      "favorite_count": "17",
+      "id_str": "2113396037612359976",
+      "truncated": false,
+      "retweet_count": "0",
+      "id": "2113396037612359976",
+      "created_at": "Thu Oct 22 22:24:15 +0000 2026",
+      "favorited": false,
+      "full_text": "投个票，艾瑞儿和如歌两个人，哪个更像是精神病人？",
+      "lang": "zh"
     }
   },
   {
@@ -30858,6 +31896,57 @@ window.YTD.tweets.part0 = [
           }
         ]
       }
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
+            "2111255019177521270"
+          ],
+          "editableUntil": "2026-10-17T01:36:36.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": false
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "user_mentions": [
+          {
+            "name": "葫芦 牛人 Mr Bull",
+            "screen_name": "MrBull2026",
+            "indices": [
+              "0",
+              "11"
+            ],
+            "id_str": "2068588282733264896",
+            "id": "2068588282733264896"
+          }
+        ],
+        "urls": []
+      },
+      "display_text_range": [
+        "0",
+        "48"
+      ],
+      "favorite_count": "0",
+      "in_reply_to_status_id_str": "2111244642046062976",
+      "id_str": "2111255019177521270",
+      "in_reply_to_user_id": "2068588282733264896",
+      "truncated": false,
+      "retweet_count": "0",
+      "id": "2111255019177521270",
+      "in_reply_to_status_id": "2111244642046062976",
+      "created_at": "Sat Oct 17 00:36:36 +0000 2026",
+      "favorited": false,
+      "full_text": "@MrBull2026 回复虚空哥，后面的照片是如假包换的如歌曼彻斯特直播视频直播截屏二次创作。",
+      "lang": "zh",
+      "in_reply_to_screen_name": "MrBull2026",
+      "in_reply_to_user_id_str": "2068588282733264896"
     }
   },
   {
@@ -96981,228 +98070,6 @@ window.YTD.tweets.part0 = [
       "edit_info": {
         "initial": {
           "editTweetIds": [
-            "2083318772274774468"
-          ],
-          "editableUntil": "2026-07-31T23:27:56.000Z",
-          "editsRemaining": "5",
-          "isEditEligible": true
-        }
-      },
-      "retweeted": false,
-      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-      "entities": {
-        "user_mentions": [],
-        "urls": [],
-        "symbols": [],
-        "media": [
-          {
-            "expanded_url": "https://x.com/qwertsabcdehf/status/2083318772274774468/photo/1",
-            "indices": [
-              "68",
-              "91"
-            ],
-            "url": "https://t.co/HDPHm7K8LF",
-            "media_url": "http://pbs.twimg.com/media/HOlvYRJWkAADpL2.jpg",
-            "id_str": "2083318765345738752",
-            "id": "2083318765345738752",
-            "media_url_https": "https://pbs.twimg.com/media/HOlvYRJWkAADpL2.jpg",
-            "sizes": {
-              "small": {
-                "w": "342",
-                "h": "680",
-                "resize": "fit"
-              },
-              "medium": {
-                "w": "604",
-                "h": "1200",
-                "resize": "fit"
-              },
-              "large": {
-                "w": "946",
-                "h": "1879",
-                "resize": "fit"
-              },
-              "thumb": {
-                "w": "150",
-                "h": "150",
-                "resize": "crop"
-              }
-            },
-            "type": "photo",
-            "display_url": "pic.x.com/HDPHm7K8LF"
-          }
-        ],
-        "hashtags": []
-      },
-      "display_text_range": [
-        "0",
-        "91"
-      ],
-      "favorite_count": "0",
-      "id_str": "2083318772274774468",
-      "truncated": false,
-      "retweet_count": "0",
-      "id": "2083318772274774468",
-      "possibly_sensitive": false,
-      "created_at": "Fri Jul 31 22:27:56 +0000 2026",
-      "favorited": false,
-      "full_text": "😂🎉💞💖 💝《歌盲之恋》女主角英国富婆歌姐的衣品，比十八线还十八线。盲三穿爱马仕裤衩，快去买些爱马仕女装给歌姐，把审美也一起升级升级。 https://t.co/HDPHm7K8LF",
-      "lang": "zh",
-      "extended_entities": {
-        "media": [
-          {
-            "expanded_url": "https://x.com/qwertsabcdehf/status/2083318772274774468/photo/1",
-            "indices": [
-              "68",
-              "91"
-            ],
-            "url": "https://t.co/HDPHm7K8LF",
-            "media_url": "http://pbs.twimg.com/media/HOlvYRJWkAADpL2.jpg",
-            "id_str": "2083318765345738752",
-            "id": "2083318765345738752",
-            "media_url_https": "https://pbs.twimg.com/media/HOlvYRJWkAADpL2.jpg",
-            "sizes": {
-              "small": {
-                "w": "342",
-                "h": "680",
-                "resize": "fit"
-              },
-              "medium": {
-                "w": "604",
-                "h": "1200",
-                "resize": "fit"
-              },
-              "large": {
-                "w": "946",
-                "h": "1879",
-                "resize": "fit"
-              },
-              "thumb": {
-                "w": "150",
-                "h": "150",
-                "resize": "crop"
-              }
-            },
-            "type": "photo",
-            "display_url": "pic.x.com/HDPHm7K8LF"
-          },
-          {
-            "expanded_url": "https://x.com/qwertsabcdehf/status/2083318772274774468/photo/1",
-            "indices": [
-              "68",
-              "91"
-            ],
-            "url": "https://t.co/HDPHm7K8LF",
-            "media_url": "http://pbs.twimg.com/media/HOlvYRCXIAAek9H.jpg",
-            "id_str": "2083318765316415488",
-            "id": "2083318765316415488",
-            "media_url_https": "https://pbs.twimg.com/media/HOlvYRCXIAAek9H.jpg",
-            "sizes": {
-              "medium": {
-                "w": "587",
-                "h": "1200",
-                "resize": "fit"
-              },
-              "large": {
-                "w": "1002",
-                "h": "2048",
-                "resize": "fit"
-              },
-              "small": {
-                "w": "333",
-                "h": "680",
-                "resize": "fit"
-              },
-              "thumb": {
-                "w": "150",
-                "h": "150",
-                "resize": "crop"
-              }
-            },
-            "type": "photo",
-            "display_url": "pic.x.com/HDPHm7K8LF"
-          },
-          {
-            "expanded_url": "https://x.com/qwertsabcdehf/status/2083318772274774468/photo/1",
-            "indices": [
-              "68",
-              "91"
-            ],
-            "url": "https://t.co/HDPHm7K8LF",
-            "media_url": "http://pbs.twimg.com/media/HOlvYREWkAAuLgM.jpg",
-            "id_str": "2083318765324767232",
-            "id": "2083318765324767232",
-            "media_url_https": "https://pbs.twimg.com/media/HOlvYREWkAAuLgM.jpg",
-            "sizes": {
-              "medium": {
-                "w": "1085",
-                "h": "1200",
-                "resize": "fit"
-              },
-              "large": {
-                "w": "1289",
-                "h": "1426",
-                "resize": "fit"
-              },
-              "small": {
-                "w": "615",
-                "h": "680",
-                "resize": "fit"
-              },
-              "thumb": {
-                "w": "150",
-                "h": "150",
-                "resize": "crop"
-              }
-            },
-            "type": "photo",
-            "display_url": "pic.x.com/HDPHm7K8LF"
-          },
-          {
-            "expanded_url": "https://x.com/qwertsabcdehf/status/2083318772274774468/photo/1",
-            "indices": [
-              "68",
-              "91"
-            ],
-            "url": "https://t.co/HDPHm7K8LF",
-            "media_url": "http://pbs.twimg.com/media/HOlvYRIXEAAZLAa.jpg",
-            "id_str": "2083318765341577216",
-            "id": "2083318765341577216",
-            "media_url_https": "https://pbs.twimg.com/media/HOlvYRIXEAAZLAa.jpg",
-            "sizes": {
-              "medium": {
-                "w": "1125",
-                "h": "1200",
-                "resize": "fit"
-              },
-              "small": {
-                "w": "637",
-                "h": "680",
-                "resize": "fit"
-              },
-              "thumb": {
-                "w": "150",
-                "h": "150",
-                "resize": "crop"
-              },
-              "large": {
-                "w": "1132",
-                "h": "1208",
-                "resize": "fit"
-              }
-            },
-            "type": "photo",
-            "display_url": "pic.x.com/HDPHm7K8LF"
-          }
-        ]
-      }
-    }
-  },
-  {
-    "tweet": {
-      "edit_info": {
-        "initial": {
-          "editTweetIds": [
             "2083275096605556803"
           ],
           "editableUntil": "2026-07-31T20:34:23.000Z",
@@ -108067,151 +108934,6 @@ window.YTD.tweets.part0 = [
             "type": "video",
             "source_status_id_str": "2071329886749241377",
             "display_url": "pic.x.com/mus65lHZKs"
-          }
-        ]
-      }
-    }
-  },
-  {
-    "tweet": {
-      "edit_info": {
-        "initial": {
-          "editTweetIds": [
-            "2080342349914292571"
-          ],
-          "editableUntil": "2026-07-23T18:20:41.000Z",
-          "editsRemaining": "5",
-          "isEditEligible": true
-        }
-      },
-      "retweeted": false,
-      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
-      "entities": {
-        "user_mentions": [],
-        "urls": [],
-        "symbols": [],
-        "media": [
-          {
-            "expanded_url": "https://x.com/fngfng78/status/2080342349914292571/video/1",
-            "indices": [
-              "149",
-              "172"
-            ],
-            "url": "https://t.co/kpun4WF2Ne",
-            "media_url": "http://pbs.twimg.com/amplify_video_thumb/2080342312731774976/img/RNjZs1hMUizb03-f.jpg",
-            "id_str": "2080342312731774976",
-            "id": "2080342312731774976",
-            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2080342312731774976/img/RNjZs1hMUizb03-f.jpg",
-            "sizes": {
-              "small": {
-                "w": "510",
-                "h": "680",
-                "resize": "fit"
-              },
-              "large": {
-                "w": "720",
-                "h": "960",
-                "resize": "fit"
-              },
-              "medium": {
-                "w": "720",
-                "h": "960",
-                "resize": "fit"
-              },
-              "thumb": {
-                "w": "150",
-                "h": "150",
-                "resize": "crop"
-              }
-            },
-            "type": "photo",
-            "display_url": "pic.x.com/kpun4WF2Ne"
-          }
-        ],
-        "hashtags": []
-      },
-      "display_text_range": [
-        "0",
-        "172"
-      ],
-      "favorite_count": "4",
-      "id_str": "2080342349914292571",
-      "truncated": false,
-      "retweet_count": "1",
-      "id": "2080342349914292571",
-      "possibly_sensitive": false,
-      "created_at": "Thu Jul 23 17:20:41 +0000 2026",
-      "favorited": false,
-      "full_text": "翠儿来稿：\n\n2023年10月30日大卫房间，大卫鸟哥温蒂和报哥讨论撩骚。\n\n大卫首先挑拨，鸟哥转嫁让如歌回答，温蒂嘲笑地哥没底线，如歌上钩，最后报哥精彩点评。\n\n地哥辩护渣男不找有夫之妇，负分。这个地哥专找有夫之妇，意图学西门庆人财两收。\n\n有仇必报点评一针见血，直击要害。\n\n想念报哥地哥了。 https://t.co/kpun4WF2Ne",
-      "lang": "zh",
-      "extended_entities": {
-        "media": [
-          {
-            "expanded_url": "https://x.com/fngfng78/status/2080342349914292571/video/1",
-            "indices": [
-              "149",
-              "172"
-            ],
-            "url": "https://t.co/kpun4WF2Ne",
-            "media_url": "http://pbs.twimg.com/amplify_video_thumb/2080342312731774976/img/RNjZs1hMUizb03-f.jpg",
-            "id_str": "2080342312731774976",
-            "video_info": {
-              "aspect_ratio": [
-                "3",
-                "4"
-              ],
-              "duration_millis": "51919",
-              "variants": [
-                {
-                  "bitrate": "2176000",
-                  "content_type": "video/mp4",
-                  "url": "https://video.twimg.com/amplify_video/2080342312731774976/vid/avc1/720x960/bVxXcv6GC-bLldTh.mp4"
-                },
-                {
-                  "content_type": "application/x-mpegURL",
-                  "url": "https://video.twimg.com/amplify_video/2080342312731774976/pl/zRyCZJNQQC49y-Xy.m3u8"
-                },
-                {
-                  "bitrate": "950000",
-                  "content_type": "video/mp4",
-                  "url": "https://video.twimg.com/amplify_video/2080342312731774976/vid/avc1/480x640/Ll_IKzy6OpWqxPx2.mp4"
-                },
-                {
-                  "bitrate": "632000",
-                  "content_type": "video/mp4",
-                  "url": "https://video.twimg.com/amplify_video/2080342312731774976/vid/avc1/320x426/V2kiXwexHjmrOb07.mp4"
-                }
-              ]
-            },
-            "additional_media_info": {
-              "monetizable": false
-            },
-            "id": "2080342312731774976",
-            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2080342312731774976/img/RNjZs1hMUizb03-f.jpg",
-            "sizes": {
-              "small": {
-                "w": "510",
-                "h": "680",
-                "resize": "fit"
-              },
-              "large": {
-                "w": "720",
-                "h": "960",
-                "resize": "fit"
-              },
-              "medium": {
-                "w": "720",
-                "h": "960",
-                "resize": "fit"
-              },
-              "thumb": {
-                "w": "150",
-                "h": "150",
-                "resize": "crop"
-              }
-            },
-            "type": "video",
-            "display_url": "pic.x.com/kpun4WF2Ne"
           }
         ]
       }

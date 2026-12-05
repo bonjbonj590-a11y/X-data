@@ -1142,6 +1142,151 @@ window.YTD.tweets.part0 = [
       "edit_info": {
         "initial": {
           "editTweetIds": [
+            "2118762141008249250"
+          ],
+          "editableUntil": "2026-11-06T18:47:13.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": true
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "entities": {
+        "user_mentions": [],
+        "urls": [],
+        "symbols": [],
+        "media": [
+          {
+            "expanded_url": "https://x.com/fngfng79/status/2118762141008249250/video/1",
+            "indices": [
+              "45",
+              "68"
+            ],
+            "url": "https://t.co/lZYQdkGVbH",
+            "media_url": "http://pbs.twimg.com/amplify_video_thumb/2118762000444428288/img/aCldDL9IZJNGxH-k.jpg",
+            "id_str": "2118762000444428288",
+            "id": "2118762000444428288",
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2118762000444428288/img/aCldDL9IZJNGxH-k.jpg",
+            "sizes": {
+              "small": {
+                "w": "680",
+                "h": "510",
+                "resize": "fit"
+              },
+              "thumb": {
+                "w": "150",
+                "h": "150",
+                "resize": "crop"
+              },
+              "medium": {
+                "w": "960",
+                "h": "720",
+                "resize": "fit"
+              },
+              "large": {
+                "w": "960",
+                "h": "720",
+                "resize": "fit"
+              }
+            },
+            "type": "photo",
+            "display_url": "pic.x.com/lZYQdkGVbH"
+          }
+        ],
+        "hashtags": []
+      },
+      "display_text_range": [
+        "0",
+        "68"
+      ],
+      "favorite_count": "3",
+      "id_str": "2118762141008249250",
+      "truncated": false,
+      "retweet_count": "0",
+      "id": "2118762141008249250",
+      "possibly_sensitive": false,
+      "created_at": "Fri Nov 06 17:47:13 +0000 2026",
+      "favorited": false,
+      "full_text": "AI短剧：老鸽子晒账单\n\n纯属虚构，请勿对号入座。\n\n主要想讽刺一下故意做人设的某些人。 https://t.co/lZYQdkGVbH",
+      "lang": "zh",
+      "extended_entities": {
+        "media": [
+          {
+            "expanded_url": "https://x.com/fngfng79/status/2118762141008249250/video/1",
+            "indices": [
+              "45",
+              "68"
+            ],
+            "url": "https://t.co/lZYQdkGVbH",
+            "media_url": "http://pbs.twimg.com/amplify_video_thumb/2118762000444428288/img/aCldDL9IZJNGxH-k.jpg",
+            "id_str": "2118762000444428288",
+            "video_info": {
+              "aspect_ratio": [
+                "4",
+                "3"
+              ],
+              "duration_millis": "56865",
+              "variants": [
+                {
+                  "bitrate": "256000",
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2118762000444428288/vid/avc1/360x270/1ha_tIlL_HmExXFq.mp4"
+                },
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2118762000444428288/pl/NDWgZJEObc9Alqsg.m3u8"
+                },
+                {
+                  "bitrate": "2176000",
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2118762000444428288/vid/avc1/960x720/MzUmdf45ezTk_3V1.mp4"
+                },
+                {
+                  "bitrate": "832000",
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2118762000444428288/vid/avc1/480x360/4pPoH4BPX6TwgbSM.mp4"
+                }
+              ]
+            },
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "id": "2118762000444428288",
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2118762000444428288/img/aCldDL9IZJNGxH-k.jpg",
+            "sizes": {
+              "small": {
+                "w": "680",
+                "h": "510",
+                "resize": "fit"
+              },
+              "thumb": {
+                "w": "150",
+                "h": "150",
+                "resize": "crop"
+              },
+              "medium": {
+                "w": "960",
+                "h": "720",
+                "resize": "fit"
+              },
+              "large": {
+                "w": "960",
+                "h": "720",
+                "resize": "fit"
+              }
+            },
+            "type": "video",
+            "display_url": "pic.x.com/lZYQdkGVbH"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
             "2118746709547221138"
           ],
           "editableUntil": "2026-11-06T17:45:54.000Z",
@@ -10311,6 +10456,52 @@ window.YTD.tweets.part0 = [
       "edit_info": {
         "initial": {
           "editTweetIds": [
+            "2116317459909107964"
+          ],
+          "editableUntil": "2026-10-31T00:52:56.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": true
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "user_mentions": [],
+        "urls": [
+          {
+            "url": "https://t.co/agglkZNJjD",
+            "expanded_url": "https://x.com/wenshanlee83/status/2115946067758043452",
+            "display_url": "x.com/wenshanlee83/s…",
+            "indices": [
+              "124",
+              "147"
+            ]
+          }
+        ]
+      },
+      "display_text_range": [
+        "0",
+        "147"
+      ],
+      "favorite_count": "7",
+      "id_str": "2116317459909107964",
+      "truncated": false,
+      "retweet_count": "0",
+      "id": "2116317459909107964",
+      "possibly_sensitive": false,
+      "created_at": "Fri Oct 30 23:52:56 +0000 2026",
+      "favorited": false,
+      "full_text": "问题是，这个八婆非要装无辜。\n\n没有哪个女人死乞白赖的非要立个贵妇的人设，骂架无所谓，有本事你别装可怜在地哥面前公开哭啊？攻击那么多女人，被打不是很应得吗？\n\n这点实力想在丸子姐面前立威，想多了吧？\n\n贵妇=骂婆=泼妇\n\n好词都让这老鸽子玷污了。 https://t.co/agglkZNJjD",
+      "lang": "zh"
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
             "2116310545464746201"
           ],
           "editableUntil": "2026-10-31T00:25:27.000Z",
@@ -17923,6 +18114,57 @@ window.YTD.tweets.part0 = [
       "edit_info": {
         "initial": {
           "editTweetIds": [
+            "2114222884797231327"
+          ],
+          "editableUntil": "2026-10-25T06:09:50.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": false
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "user_mentions": [
+          {
+            "name": "Normandy",
+            "screen_name": "wuyanliushe",
+            "indices": [
+              "0",
+              "12"
+            ],
+            "id_str": "1653154321675223041",
+            "id": "1653154321675223041"
+          }
+        ],
+        "urls": []
+      },
+      "display_text_range": [
+        "0",
+        "73"
+      ],
+      "favorite_count": "1",
+      "in_reply_to_status_id_str": "2114213190884286542",
+      "id_str": "2114222884797231327",
+      "in_reply_to_user_id": "1653154321675223041",
+      "truncated": false,
+      "retweet_count": "0",
+      "id": "2114222884797231327",
+      "in_reply_to_status_id": "2114213190884286542",
+      "created_at": "Sun Oct 25 05:09:50 +0000 2026",
+      "favorited": false,
+      "full_text": "@wuyanliushe 别的不提，说个简单道理。\n\n你鸽子不打别人了，别人就必须停止下来吗？你去唱歌了，别人凭什么不能骂你？因为你作恶在先啊。😂",
+      "lang": "zh",
+      "in_reply_to_screen_name": "wuyanliushe",
+      "in_reply_to_user_id_str": "1653154321675223041"
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
             "2114158368726081752"
           ],
           "editableUntil": "2026-10-25T01:53:28.000Z",
@@ -22127,6 +22369,57 @@ window.YTD.tweets.part0 = [
       "lang": "zh",
       "in_reply_to_screen_name": "Xuzhihong1964",
       "in_reply_to_user_id_str": "840566324845805572"
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
+            "2113393801020547468"
+          ],
+          "editableUntil": "2026-10-22T23:15:21.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": false
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "user_mentions": [
+          {
+            "name": "翠儿",
+            "screen_name": "JadeWan97600889",
+            "indices": [
+              "0",
+              "16"
+            ],
+            "id_str": "1117235172582121472",
+            "id": "1117235172582121472"
+          }
+        ],
+        "urls": []
+      },
+      "display_text_range": [
+        "0",
+        "112"
+      ],
+      "favorite_count": "1",
+      "in_reply_to_status_id_str": "2113382285923995918",
+      "id_str": "2113393801020547468",
+      "in_reply_to_user_id": "1117235172582121472",
+      "truncated": false,
+      "retweet_count": "0",
+      "id": "2113393801020547468",
+      "in_reply_to_status_id": "2113382285923995918",
+      "created_at": "Thu Oct 22 22:15:21 +0000 2026",
+      "favorited": false,
+      "full_text": "@JadeWan97600889 一群老油条逗一个精神病人玩的很嗨，多少有点不厚道，但是我喜欢。😂\n\n艾瑞儿都会睡觉，老鸽子可是奋战了一整天了。\n\n祥林嫂般的几句话反反复复复读机一般，这个蠢货，还有脸自封贵妇华人之光，我呸！",
+      "lang": "zh",
+      "in_reply_to_screen_name": "JadeWan97600889",
+      "in_reply_to_user_id_str": "1117235172582121472"
     }
   },
   {
@@ -30692,6 +30985,130 @@ window.YTD.tweets.part0 = [
       "favorited": false,
       "full_text": "穷矮挫残中推地板茹露逼\n伪造虚假人设建立虚拟优越感\n骗粉攻击他人\n无奈认知欠缺云旅游盗图被揭穿 https://t.co/NmVsNMBlD0",
       "lang": "zh"
+    }
+  },
+  {
+    "tweet": {
+      "edit_info": {
+        "initial": {
+          "editTweetIds": [
+            "2111496315381363063"
+          ],
+          "editableUntil": "2026-10-17T17:35:25.000Z",
+          "editsRemaining": "5",
+          "isEditEligible": true
+        }
+      },
+      "retweeted": false,
+      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+      "entities": {
+        "user_mentions": [],
+        "urls": [
+          {
+            "url": "https://t.co/9X6RPuAnEt",
+            "expanded_url": "https://x.com/fngfng79/status/2111465009893278057",
+            "display_url": "x.com/fngfng79/statu…",
+            "indices": [
+              "28",
+              "51"
+            ]
+          }
+        ],
+        "symbols": [],
+        "media": [
+          {
+            "expanded_url": "https://x.com/fngfng79/status/2111496315381363063/photo/1",
+            "indices": [
+              "52",
+              "75"
+            ],
+            "url": "https://t.co/RJXHgcZXC6",
+            "media_url": "http://pbs.twimg.com/media/HU2Ks0qWYAAnE6K.jpg",
+            "id_str": "2111496302961778688",
+            "id": "2111496302961778688",
+            "media_url_https": "https://pbs.twimg.com/media/HU2Ks0qWYAAnE6K.jpg",
+            "sizes": {
+              "large": {
+                "w": "1284",
+                "h": "1769",
+                "resize": "fit"
+              },
+              "small": {
+                "w": "494",
+                "h": "680",
+                "resize": "fit"
+              },
+              "medium": {
+                "w": "871",
+                "h": "1200",
+                "resize": "fit"
+              },
+              "thumb": {
+                "w": "150",
+                "h": "150",
+                "resize": "crop"
+              }
+            },
+            "type": "photo",
+            "display_url": "pic.x.com/RJXHgcZXC6"
+          }
+        ],
+        "hashtags": []
+      },
+      "display_text_range": [
+        "0",
+        "75"
+      ],
+      "favorite_count": "7",
+      "id_str": "2111496315381363063",
+      "truncated": false,
+      "retweet_count": "0",
+      "id": "2111496315381363063",
+      "possibly_sensitive": false,
+      "created_at": "Sat Oct 17 16:35:25 +0000 2026",
+      "favorited": false,
+      "full_text": "谁再为老鸽子辩护说她只是专心唱歌的，我要问候你们全家。 https://t.co/9X6RPuAnEt https://t.co/RJXHgcZXC6",
+      "lang": "zh",
+      "extended_entities": {
+        "media": [
+          {
+            "expanded_url": "https://x.com/fngfng79/status/2111496315381363063/photo/1",
+            "indices": [
+              "52",
+              "75"
+            ],
+            "url": "https://t.co/RJXHgcZXC6",
+            "media_url": "http://pbs.twimg.com/media/HU2Ks0qWYAAnE6K.jpg",
+            "id_str": "2111496302961778688",
+            "id": "2111496302961778688",
+            "media_url_https": "https://pbs.twimg.com/media/HU2Ks0qWYAAnE6K.jpg",
+            "sizes": {
+              "large": {
+                "w": "1284",
+                "h": "1769",
+                "resize": "fit"
+              },
+              "small": {
+                "w": "494",
+                "h": "680",
+                "resize": "fit"
+              },
+              "medium": {
+                "w": "871",
+                "h": "1200",
+                "resize": "fit"
+              },
+              "thumb": {
+                "w": "150",
+                "h": "150",
+                "resize": "crop"
+              }
+            },
+            "type": "photo",
+            "display_url": "pic.x.com/RJXHgcZXC6"
+          }
+        ]
+      }
     }
   },
   {
@@ -98070,228 +98487,6 @@ window.YTD.tweets.part0 = [
       "edit_info": {
         "initial": {
           "editTweetIds": [
-            "2083318772274774468"
-          ],
-          "editableUntil": "2026-07-31T23:27:56.000Z",
-          "editsRemaining": "5",
-          "isEditEligible": true
-        }
-      },
-      "retweeted": false,
-      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
-      "entities": {
-        "user_mentions": [],
-        "urls": [],
-        "symbols": [],
-        "media": [
-          {
-            "expanded_url": "https://x.com/qwertsabcdehf/status/2083318772274774468/photo/1",
-            "indices": [
-              "68",
-              "91"
-            ],
-            "url": "https://t.co/HDPHm7K8LF",
-            "media_url": "http://pbs.twimg.com/media/HOlvYRJWkAADpL2.jpg",
-            "id_str": "2083318765345738752",
-            "id": "2083318765345738752",
-            "media_url_https": "https://pbs.twimg.com/media/HOlvYRJWkAADpL2.jpg",
-            "sizes": {
-              "small": {
-                "w": "342",
-                "h": "680",
-                "resize": "fit"
-              },
-              "medium": {
-                "w": "604",
-                "h": "1200",
-                "resize": "fit"
-              },
-              "large": {
-                "w": "946",
-                "h": "1879",
-                "resize": "fit"
-              },
-              "thumb": {
-                "w": "150",
-                "h": "150",
-                "resize": "crop"
-              }
-            },
-            "type": "photo",
-            "display_url": "pic.x.com/HDPHm7K8LF"
-          }
-        ],
-        "hashtags": []
-      },
-      "display_text_range": [
-        "0",
-        "91"
-      ],
-      "favorite_count": "0",
-      "id_str": "2083318772274774468",
-      "truncated": false,
-      "retweet_count": "0",
-      "id": "2083318772274774468",
-      "possibly_sensitive": false,
-      "created_at": "Fri Jul 31 22:27:56 +0000 2026",
-      "favorited": false,
-      "full_text": "😂🎉💞💖 💝《歌盲之恋》女主角英国富婆歌姐的衣品，比十八线还十八线。盲三穿爱马仕裤衩，快去买些爱马仕女装给歌姐，把审美也一起升级升级。 https://t.co/HDPHm7K8LF",
-      "lang": "zh",
-      "extended_entities": {
-        "media": [
-          {
-            "expanded_url": "https://x.com/qwertsabcdehf/status/2083318772274774468/photo/1",
-            "indices": [
-              "68",
-              "91"
-            ],
-            "url": "https://t.co/HDPHm7K8LF",
-            "media_url": "http://pbs.twimg.com/media/HOlvYRJWkAADpL2.jpg",
-            "id_str": "2083318765345738752",
-            "id": "2083318765345738752",
-            "media_url_https": "https://pbs.twimg.com/media/HOlvYRJWkAADpL2.jpg",
-            "sizes": {
-              "small": {
-                "w": "342",
-                "h": "680",
-                "resize": "fit"
-              },
-              "medium": {
-                "w": "604",
-                "h": "1200",
-                "resize": "fit"
-              },
-              "large": {
-                "w": "946",
-                "h": "1879",
-                "resize": "fit"
-              },
-              "thumb": {
-                "w": "150",
-                "h": "150",
-                "resize": "crop"
-              }
-            },
-            "type": "photo",
-            "display_url": "pic.x.com/HDPHm7K8LF"
-          },
-          {
-            "expanded_url": "https://x.com/qwertsabcdehf/status/2083318772274774468/photo/1",
-            "indices": [
-              "68",
-              "91"
-            ],
-            "url": "https://t.co/HDPHm7K8LF",
-            "media_url": "http://pbs.twimg.com/media/HOlvYRCXIAAek9H.jpg",
-            "id_str": "2083318765316415488",
-            "id": "2083318765316415488",
-            "media_url_https": "https://pbs.twimg.com/media/HOlvYRCXIAAek9H.jpg",
-            "sizes": {
-              "medium": {
-                "w": "587",
-                "h": "1200",
-                "resize": "fit"
-              },
-              "large": {
-                "w": "1002",
-                "h": "2048",
-                "resize": "fit"
-              },
-              "small": {
-                "w": "333",
-                "h": "680",
-                "resize": "fit"
-              },
-              "thumb": {
-                "w": "150",
-                "h": "150",
-                "resize": "crop"
-              }
-            },
-            "type": "photo",
-            "display_url": "pic.x.com/HDPHm7K8LF"
-          },
-          {
-            "expanded_url": "https://x.com/qwertsabcdehf/status/2083318772274774468/photo/1",
-            "indices": [
-              "68",
-              "91"
-            ],
-            "url": "https://t.co/HDPHm7K8LF",
-            "media_url": "http://pbs.twimg.com/media/HOlvYREWkAAuLgM.jpg",
-            "id_str": "2083318765324767232",
-            "id": "2083318765324767232",
-            "media_url_https": "https://pbs.twimg.com/media/HOlvYREWkAAuLgM.jpg",
-            "sizes": {
-              "medium": {
-                "w": "1085",
-                "h": "1200",
-                "resize": "fit"
-              },
-              "large": {
-                "w": "1289",
-                "h": "1426",
-                "resize": "fit"
-              },
-              "small": {
-                "w": "615",
-                "h": "680",
-                "resize": "fit"
-              },
-              "thumb": {
-                "w": "150",
-                "h": "150",
-                "resize": "crop"
-              }
-            },
-            "type": "photo",
-            "display_url": "pic.x.com/HDPHm7K8LF"
-          },
-          {
-            "expanded_url": "https://x.com/qwertsabcdehf/status/2083318772274774468/photo/1",
-            "indices": [
-              "68",
-              "91"
-            ],
-            "url": "https://t.co/HDPHm7K8LF",
-            "media_url": "http://pbs.twimg.com/media/HOlvYRIXEAAZLAa.jpg",
-            "id_str": "2083318765341577216",
-            "id": "2083318765341577216",
-            "media_url_https": "https://pbs.twimg.com/media/HOlvYRIXEAAZLAa.jpg",
-            "sizes": {
-              "medium": {
-                "w": "1125",
-                "h": "1200",
-                "resize": "fit"
-              },
-              "small": {
-                "w": "637",
-                "h": "680",
-                "resize": "fit"
-              },
-              "thumb": {
-                "w": "150",
-                "h": "150",
-                "resize": "crop"
-              },
-              "large": {
-                "w": "1132",
-                "h": "1208",
-                "resize": "fit"
-              }
-            },
-            "type": "photo",
-            "display_url": "pic.x.com/HDPHm7K8LF"
-          }
-        ]
-      }
-    }
-  },
-  {
-    "tweet": {
-      "edit_info": {
-        "initial": {
-          "editTweetIds": [
             "2083275096605556803"
           ],
           "editableUntil": "2026-07-31T20:34:23.000Z",
@@ -109156,151 +109351,6 @@ window.YTD.tweets.part0 = [
             "type": "video",
             "source_status_id_str": "2071329886749241377",
             "display_url": "pic.x.com/mus65lHZKs"
-          }
-        ]
-      }
-    }
-  },
-  {
-    "tweet": {
-      "edit_info": {
-        "initial": {
-          "editTweetIds": [
-            "2080342349914292571"
-          ],
-          "editableUntil": "2026-07-23T18:20:41.000Z",
-          "editsRemaining": "5",
-          "isEditEligible": true
-        }
-      },
-      "retweeted": false,
-      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
-      "entities": {
-        "user_mentions": [],
-        "urls": [],
-        "symbols": [],
-        "media": [
-          {
-            "expanded_url": "https://x.com/fngfng78/status/2080342349914292571/video/1",
-            "indices": [
-              "149",
-              "172"
-            ],
-            "url": "https://t.co/kpun4WF2Ne",
-            "media_url": "http://pbs.twimg.com/amplify_video_thumb/2080342312731774976/img/RNjZs1hMUizb03-f.jpg",
-            "id_str": "2080342312731774976",
-            "id": "2080342312731774976",
-            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2080342312731774976/img/RNjZs1hMUizb03-f.jpg",
-            "sizes": {
-              "small": {
-                "w": "510",
-                "h": "680",
-                "resize": "fit"
-              },
-              "large": {
-                "w": "720",
-                "h": "960",
-                "resize": "fit"
-              },
-              "medium": {
-                "w": "720",
-                "h": "960",
-                "resize": "fit"
-              },
-              "thumb": {
-                "w": "150",
-                "h": "150",
-                "resize": "crop"
-              }
-            },
-            "type": "photo",
-            "display_url": "pic.x.com/kpun4WF2Ne"
-          }
-        ],
-        "hashtags": []
-      },
-      "display_text_range": [
-        "0",
-        "172"
-      ],
-      "favorite_count": "4",
-      "id_str": "2080342349914292571",
-      "truncated": false,
-      "retweet_count": "1",
-      "id": "2080342349914292571",
-      "possibly_sensitive": false,
-      "created_at": "Thu Jul 23 17:20:41 +0000 2026",
-      "favorited": false,
-      "full_text": "翠儿来稿：\n\n2023年10月30日大卫房间，大卫鸟哥温蒂和报哥讨论撩骚。\n\n大卫首先挑拨，鸟哥转嫁让如歌回答，温蒂嘲笑地哥没底线，如歌上钩，最后报哥精彩点评。\n\n地哥辩护渣男不找有夫之妇，负分。这个地哥专找有夫之妇，意图学西门庆人财两收。\n\n有仇必报点评一针见血，直击要害。\n\n想念报哥地哥了。 https://t.co/kpun4WF2Ne",
-      "lang": "zh",
-      "extended_entities": {
-        "media": [
-          {
-            "expanded_url": "https://x.com/fngfng78/status/2080342349914292571/video/1",
-            "indices": [
-              "149",
-              "172"
-            ],
-            "url": "https://t.co/kpun4WF2Ne",
-            "media_url": "http://pbs.twimg.com/amplify_video_thumb/2080342312731774976/img/RNjZs1hMUizb03-f.jpg",
-            "id_str": "2080342312731774976",
-            "video_info": {
-              "aspect_ratio": [
-                "3",
-                "4"
-              ],
-              "duration_millis": "51919",
-              "variants": [
-                {
-                  "bitrate": "2176000",
-                  "content_type": "video/mp4",
-                  "url": "https://video.twimg.com/amplify_video/2080342312731774976/vid/avc1/720x960/bVxXcv6GC-bLldTh.mp4"
-                },
-                {
-                  "content_type": "application/x-mpegURL",
-                  "url": "https://video.twimg.com/amplify_video/2080342312731774976/pl/zRyCZJNQQC49y-Xy.m3u8"
-                },
-                {
-                  "bitrate": "950000",
-                  "content_type": "video/mp4",
-                  "url": "https://video.twimg.com/amplify_video/2080342312731774976/vid/avc1/480x640/Ll_IKzy6OpWqxPx2.mp4"
-                },
-                {
-                  "bitrate": "632000",
-                  "content_type": "video/mp4",
-                  "url": "https://video.twimg.com/amplify_video/2080342312731774976/vid/avc1/320x426/V2kiXwexHjmrOb07.mp4"
-                }
-              ]
-            },
-            "additional_media_info": {
-              "monetizable": false
-            },
-            "id": "2080342312731774976",
-            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2080342312731774976/img/RNjZs1hMUizb03-f.jpg",
-            "sizes": {
-              "small": {
-                "w": "510",
-                "h": "680",
-                "resize": "fit"
-              },
-              "large": {
-                "w": "720",
-                "h": "960",
-                "resize": "fit"
-              },
-              "medium": {
-                "w": "720",
-                "h": "960",
-                "resize": "fit"
-              },
-              "thumb": {
-                "w": "150",
-                "h": "150",
-                "resize": "crop"
-              }
-            },
-            "type": "video",
-            "display_url": "pic.x.com/kpun4WF2Ne"
           }
         ]
       }
